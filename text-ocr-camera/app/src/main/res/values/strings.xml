@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Text OCR Camera</string>
+    <string name="camera_permission_rationale">Se necesita acceso a la cámara para detectar texto.</string>
+    <string name="grant">Conceder</string>
+</resources>
